@@ -5,4 +5,7 @@ This is demo for Git &amp; Github class.
 Shradhha Khapra 
 
 # Student 
-Kishan Mishra 
+Kishan Mishra
+
+# College
+MNNIT ALLAHABAD 
